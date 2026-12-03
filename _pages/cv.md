@@ -7,7 +7,7 @@ nav: true
 nav_order: 6
 ---
 
-{% assign cv_url = '/assets/pdf/hh-cv-general.pdf' | relative_url %}
+{% assign cv_url = '/assets/pdf/HH01-CV(general).pdf' | relative_url %}
 
 <p>
   <a href="{{ cv_url }}" target="_blank" rel="noopener noreferrer" title="Download CV">
