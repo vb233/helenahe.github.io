@@ -2,13 +2,22 @@
 layout: page
 permalink: /cv/
 title: CV
-description: Please download my CV using the icon beside, or preview it below.
+description: Download my CV using the icon below, or preview it on this page.
 nav: true
 nav_order: 6
 ---
 
-<iframe src="/assets/pdf/HH01-CV(general).pdf" width="100%" height="800px" style="border: none;">
-  Your browser doesn't support embedded PDFs.
-</iframe>
+{% assign cv_url = '/assets/pdf/hh-cv-general.pdf' | relative_url %}
 
-<p>If the preview above doesn't load, <a href="/assets/pdf/HH01-CV(general).pdf" target="_blank">click here to download my CV</a> directly.</p>
+<p>
+  <a href="{{ cv_url }}" target="_blank" rel="noopener noreferrer" title="Download CV">
+    <i class="fa-solid fa-file-pdf fa-2x"></i> Download CV (PDF)
+  </a>
+</p>
+
+<object data="{{ cv_url }}" type="application/pdf" width="100%" height="800px">
+  <p>
+    Your browser can't display the PDF here.
+    <a href="{{ cv_url }}" target="_blank" rel="noopener noreferrer">Click here to download my CV</a> instead.
+  </p>
+</object>
